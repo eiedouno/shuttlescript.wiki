@@ -6,4 +6,4 @@ Note: this documentation is about the Format of Shuttle scripts. If you are look
 
 ## Getting started
 
-See [starting a project]().
+See [starting a project](https://github.com/eiedouno/shuttlescript/wiki/Creating-a-Project).
