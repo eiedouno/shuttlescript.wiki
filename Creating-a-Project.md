@@ -8,7 +8,7 @@ You can open a new project with the following command:
 ```
 shuttle new <directory>
 ```
-where <directory> is the directory of the new project.<br>
+where "directory" is the directory of the new project.<br>
 ex. `shuttle new ~/example`
 
 If you already have a directory made for the project, you can initialize the directory.
