@@ -1,5 +1,3 @@
-# Starting a project
-
 This giude assumes you already have Shuttle installed.<br>
 Installation instructions can be found inside the [Shuttle wiki](https://github.com/eiedouno/shuttle/wiki/Install).
 

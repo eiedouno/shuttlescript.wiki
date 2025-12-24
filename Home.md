@@ -1,4 +1,4 @@
-# Welcome to the Shuttle Script Format wiki!
+# Welcome to the Shuttle Script Format documentation!
 
 Note: this documentation is about the Format of Shuttle scripts. If you are looking for shuttle itself please see the [Shuttle Documentation](https://github.com/eieoduno/shuttle/wiki).
 
