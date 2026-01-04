@@ -8,14 +8,14 @@ The purpose of this folder is to allow the ability of multiline text without con
 
 The only thing you need to do is add an `echo` or `printf` statement in one of the files. The file inside the folder still must have the `.bash` extension.
 
-> lib/texts/example.bash
+> `lib/texts/example.bash`
 ```
 printf "Hello, World!
 I'm other text.\n"
 ```
 Then just source the file when you want to print it.
 
-> src/main.bash
+> `src/main.bash`
 ```
 main() {
     source ./lib/texts/example.bash
