@@ -18,10 +18,11 @@ shuttle init
 
 ---
 
-With your new project opened you should see two new files: `{name of script}` and `src/main.bash`<br>
+With your new project opened you should see two new files: one should be called the name of the script and `src/main.bash`<br>
 ex. `example; src/main.bash`
 
-You must call your script from the command line from the directory that it is inside.
+You must call your script from the command line from the directory that it is inside.<br>
+So, if `/home/user/example` is the project root:
 ```
 bash /home/user/example$ ./example
 Hello, world!
